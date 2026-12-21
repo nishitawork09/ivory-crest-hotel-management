@@ -1,0 +1,119 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600&display=swap");
+
+/* ===== Page Background ===== */
+.bookingsContainer {
+  padding: 80px 5%;
+  min-height: 100vh;
+  /* Soft luxury gradient - fits perfect with Cormorant */
+  background: linear-gradient(to bottom, #faf9f6 0%, #f2f1ed 40%, #eceae5 100%);
+}
+
+/* ===== Title (Editorial Heading) ===== */
+.bookingsTitle {
+  /* 🔥 Updated to Cormorant Garamond */
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(
+    32px,
+    5vw,
+    42px
+  ); /* Increased size slightly for serif impact */
+  font-weight: 600;
+  letter-spacing: 1px; /* Serifs need less letter spacing than sans-serifs */
+  text-transform: capitalize; /* "Our Bookings" looks more editorial than "OUR BOOKINGS" */
+  margin-bottom: 50px;
+  color: #1a1a1a;
+  text-align: center;
+}
+
+/* ===== Grid ===== */
+.bookingGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 30px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+/* ===== Card ===== */
+.bookingCard {
+  background: #ffffff;
+  border-radius: 12px; /* Slightly tighter radius for an "expensive" feel */
+  padding: 28px;
+  border: 1px solid #e6e4df;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+  transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Accent line */
+.bookingCard::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(
+    to right,
+    #1a1a1a,
+    #d4af37
+  ); /* Added a hint of gold */
+  opacity: 0.3;
+}
+
+.bookingCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+  border-color: #d6d6d6;
+}
+
+/* ===== Rows ===== */
+.bookingRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #f0efec;
+}
+
+/* ===== Labels (Clean modern secondary text) ===== */
+.bookingLabel {
+  /* 🔥 Updated to Montserrat */
+  font-family: "Montserrat", sans-serif;
+  font-size: 10px; /* Kept small and uppercase for hierarchy */
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #888888;
+  font-weight: 500;
+}
+
+/* ===== Values (Readable modern data) ===== */
+.bookingValue {
+  /* 🔥 Updated to Montserrat */
+  font-family: "Montserrat", sans-serif;
+  color: #333333;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+/* First row highlight (e.g. Room Name) */
+.bookingRow:first-child .bookingValue {
+  /* 🔥 Switch the main value back to Cormorant for an elegant card title */
+  font-family: "Cormorant Garamond", serif;
+  font-size: 18px;
+  color: #111111;
+  font-weight: 600;
+  letter-spacing: 0px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+  .bookingsContainer {
+    padding: 40px 20px;
+  }
+  .bookingCard {
+    padding: 24px;
+  }
+}

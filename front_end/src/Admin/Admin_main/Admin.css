@@ -1,0 +1,112 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Montserrat:wght@300;400;500;600&display=swap");
+
+/* ===== MAIN CONTAINER ===== */
+.adminContainer {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+
+  /* soft ivory background - keeps the premium hotel vibe */
+  background: linear-gradient(to bottom, #faf9f6 0%, #f2f1ed 50%, #eceae5 100%);
+
+  /* Setting body font to Montserrat for general UI elements */
+  font-family: "Montserrat", sans-serif;
+}
+
+/* ===== MAIN CONTENT AREA ===== */
+.adminMain {
+  flex: 1;
+  padding: 60px 50px; /* Slightly more breathing room */
+
+  height: 100vh;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+}
+
+/* ===== HEADER ===== */
+.adminHeader {
+  margin-bottom: 40px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e6e4df;
+}
+
+.adminTitle {
+  /* 🔥 Updated to Cormorant Garamond for the editorial look */
+  font-family: "Cormorant Garamond", serif;
+  font-size: 42px; /* Serifs look better larger */
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: capitalize; /* More elegant than uppercase for this font */
+
+  color: #1a1a1a;
+}
+
+/* ===== CONTENT SECTION (THE CARD) ===== */
+.adminSection {
+  background: #ffffff;
+  padding: 40px;
+
+  /* Tighter radius (12px) for a more tailored, formal appearance */
+  border-radius: 12px;
+  border: 1px solid #e6e4df;
+
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.04);
+  min-height: 400px;
+  position: relative;
+  overflow: hidden;
+
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Subtle gold/dark accent line at the top of sections */
+.adminSection::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(to right, #1a1a1a, #d4af37);
+  opacity: 0.3;
+}
+
+/* subtle hover lift */
+.adminSection:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.07);
+  border-color: #d6d6d6;
+}
+
+/* ===== CUSTOM SCROLLBAR (Minimalist) ===== */
+.adminMain::-webkit-scrollbar {
+  width: 5px;
+}
+
+.adminMain::-webkit-scrollbar-track {
+  background: transparent; /* Cleaner look */
+}
+
+.adminMain::-webkit-scrollbar-thumb {
+  background: #d6d4d0;
+  border-radius: 10px;
+}
+
+.adminMain::-webkit-scrollbar-thumb:hover {
+  background: #1a1a1a; /* Darkens to match theme on interaction */
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+  .adminMain {
+    padding: 30px 20px;
+  }
+
+  .adminTitle {
+    font-size: 32px;
+  }
+
+  .adminSection {
+    padding: 25px;
+  }
+}

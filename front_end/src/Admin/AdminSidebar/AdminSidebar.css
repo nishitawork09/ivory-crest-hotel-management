@@ -1,0 +1,127 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Montserrat:wght@300;400;500;600&display=swap");
+
+/* ===== SIDEBAR ===== */
+.adminSidebar {
+  width: 260px; /* Slightly wider for better letter spacing */
+  height: 100vh;
+
+  /* Premium ivory/sand background */
+  background: #f9f8f6;
+  color: #1a1a1a;
+
+  padding: 50px 24px;
+
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+
+  border-right: 1px solid #e6e4df;
+  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.02);
+
+  z-index: 1000;
+}
+
+/* ===== LOGO / BRANDING ===== */
+.sidebarLogo {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+/* If you use text instead of an image for the logo */
+.sidebarLogo h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #1a1a1a;
+}
+
+.sidebarLogo img {
+  width: 140px;
+  object-fit: contain;
+  filter: grayscale(100%); /* Keeps it editorial and clean */
+  transition: all 0.4s ease;
+}
+
+.sidebarLogo img:hover {
+  filter: grayscale(0%);
+  transform: scale(1.02);
+}
+
+/* ===== MENU ===== */
+.sidebarMenu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* ===== NAVIGATION BUTTONS ===== */
+.sidebarBtn {
+  background: transparent;
+  border: 1px solid transparent;
+
+  /* 🔥 Updated to Montserrat for clean, modern navigation */
+  font-family: "Montserrat", sans-serif;
+  color: #777777;
+
+  padding: 14px 18px;
+  border-radius: 4px; /* Squared-off luxury geometry */
+
+  cursor: pointer;
+  text-align: left;
+
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 2px; /* Increased tracking for high-end feel */
+  font-weight: 500;
+
+  display: flex;
+  align-items: center;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* ===== ACTIVE STATE ===== */
+.sidebarBtn.active {
+  background: #1a1a1a; /* True black/dark grey for premium contrast */
+  color: #ffffff;
+  border-color: #1a1a1a;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== HOVER STATE ===== */
+.sidebarBtn:hover:not(.active) {
+  background: rgba(26, 26, 26, 0.03);
+  color: #1a1a1a;
+  transform: translateX(5px);
+}
+
+/* ===== LOGOUT SECTION ===== */
+.sidebarLogoutContainer {
+  margin-top: auto;
+  padding-top: 25px;
+  border-top: 1px solid #e6e4df;
+}
+
+.sidebarLogout.sidebarBtn {
+  color: #b02a2a;
+  border: 1px solid transparent;
+  justify-content: flex-start; /* Kept aligned with other buttons */
+  border-radius: 4px; /* Removed the 999px pill to match theme */
+}
+
+.sidebarLogout.sidebarBtn:hover {
+  background: rgba(176, 42, 42, 0.05);
+  color: #b02a2a;
+  border-color: rgba(176, 42, 42, 0.2);
+  transform: translateX(5px);
+}
+
+/* Optional: Active indicator for "Old Money" style */
+.sidebarBtn.active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 3px;
+  height: 20px;
+  background: #d4af37; /* Gold accent line */
+}

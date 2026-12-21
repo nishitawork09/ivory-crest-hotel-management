@@ -1,0 +1,139 @@
+/* ===== Google Fonts Import (remove if already in index.css) ===== */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600&display=swap");
+
+/* Main Footer Wrapper */
+.footer {
+  background: #faf9f6;
+  color: #1a1a1a;
+  padding: 80px 20px 25px;
+  position: relative;
+  border-top: 2px solid #cccccc;
+}
+
+.footer::before {
+  content: "";
+  display: block;
+  height: 1px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+/* Flex Container */
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto 20px;
+  gap: 40px;
+}
+
+.footer-section {
+  max-width: 300px;
+  min-width: 250px;
+}
+
+/* Brand Title */
+.footer-section h2 {
+  color: #1a1a1a;
+  font-weight: 300;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+  font-size: 24px;
+  font-family: "Cormorant Garamond", serif; /* ✅ */
+}
+
+/* Column Headers */
+.footer-section h3 {
+  color: #1a1a1a;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #cccccc;
+  display: inline-block;
+  padding-bottom: 5px;
+  font-family: "Montserrat", sans-serif; /* ✅ */
+}
+
+/* Footer Text */
+.footer-section p {
+  margin: 12px 0;
+  font-size: 14px;
+  color: #444444;
+  line-height: 1.6;
+  font-weight: 300;
+  transition: all 0.3s ease;
+  font-family: "Montserrat", sans-serif; /* ✅ */
+}
+
+/* Icons */
+.footer-section i {
+  color: #1a1a1a;
+  margin-right: 12px;
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* Interactive Link Effect */
+.footer-section p:hover {
+  color: #000000;
+  transform: translateX(5px);
+  cursor: pointer;
+}
+
+/* Copyright Bar */
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #cccccc;
+  padding-top: 20px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #888;
+  font-family: "Montserrat", sans-serif; /* ✅ */
+}
+
+/* ===== Scroll Reveal ===== */
+.footer-container {
+  opacity: 0;
+  transform: translateY(24px);
+  filter: blur(3px);
+  animation: footerReveal linear both;
+  animation-timeline: view();
+  animation-range: entry 0% entry 35%;
+}
+
+.footer-bottom {
+  opacity: 0;
+  animation: footerReveal linear both;
+  animation-timeline: view();
+  animation-range: entry 10% entry 40%;
+}
+
+@keyframes footerReveal {
+  from { opacity: 0; transform: translateY(24px); filter: blur(3px); }
+  to   { opacity: 1; transform: translateY(0);    filter: blur(0); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-section {
+    max-width: 100%;
+  }
+
+  .footer-section h3 {
+    border-bottom: none;
+  }
+}

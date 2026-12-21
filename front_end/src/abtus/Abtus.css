@@ -1,0 +1,174 @@
+/* ===== Google Fonts Import ===== */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap");
+
+/* ===== Section Wrapper ===== */
+.abtus-cont {
+  padding: 120px 0;
+  background-color: #faf9f6;
+}
+
+/* ===== Container ===== */
+.abtus {
+  width: 85%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* ===== Heading ===== */
+.about-title {
+  text-align: center;
+  font-size: clamp(28px, 5vw, 42px);
+  font-weight: 300;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  color: #1a1a1a;
+  margin-bottom: 60px;
+  position: relative;
+  font-family: "Cormorant Garamond", serif;
+}
+
+.about-title::after {
+  content: "";
+  width: 60px;
+  height: 2px;
+  background-color: #1a1a1a;
+  display: block;
+  margin: 18px auto 0;
+  transition: width 0.4s ease;
+}
+
+.abtus-cont:hover .about-title::after {
+  width: 100px;
+}
+
+/* ===== Content Card ===== */
+.abtus-content {
+  background: #ffffff;
+  padding: 70px 60px;
+  border-radius: 20px;
+  border: 1px solid #e6e4df;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.abtus-content:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.06);
+}
+
+/* ===== Paragraph ===== */
+.abtus-content p {
+  font-size: 16px;
+  line-height: 1.9;
+  color: #5f5f5f;
+  margin-bottom: 28px;
+  font-weight: 300;
+  font-family: "Montserrat", sans-serif;
+}
+
+/* ===== Sub Headings ===== */
+.abtus-content h3 {
+  font-size: 19px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #1a1a1a;
+  margin: 35px 0 15px;
+  font-family: "Cormorant Garamond", serif;
+}
+
+/* ===== List ===== */
+.abtus-content ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 25px;
+}
+
+.abtus-content ul li {
+  margin-bottom: 14px;
+  color: #666666;
+  padding-left: 26px;
+  position: relative;
+  font-weight: 300;
+  line-height: 1.6;
+  font-family: "Montserrat", sans-serif;
+}
+
+.abtus-content ul li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+/* ===== Scroll Reveal ===== */
+/* Animate the inner container, NOT the outer wrapper */
+.abtus {
+  opacity: 0;
+  transform: translateY(30px);
+  filter: blur(4px);
+  animation: abtusReveal linear both;
+  animation-timeline: view();
+  animation-range: entry 0% entry 55%;
+}
+
+.about-title {
+  opacity: 0;
+  transform: translateY(-20px);
+  filter: blur(3px);
+  animation: abtusReveal linear both;
+  animation-timeline: view();
+  animation-range: entry 0% entry 55%;
+}
+
+.abtus-content {
+  opacity: 0;
+  transform: translateY(24px);
+  filter: blur(3px);
+  animation: abtusReveal linear both;
+  animation-timeline: view();
+  animation-range: entry 0% entry 60%;
+}
+
+@keyframes abtusReveal {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .abtus-cont {
+    padding: 80px 20px;
+  }
+
+  .abtus {
+    width: 95%;
+  }
+
+  .abtus-content {
+    padding: 45px 25px;
+    border-radius: 16px;
+  }
+
+  .about-title {
+    letter-spacing: 4px;
+  }
+}
+
+@media (max-width: 480px) {
+  .abtus-content p {
+    font-size: 14.5px;
+    line-height: 1.8;
+  }
+}

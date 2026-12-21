@@ -1,0 +1,167 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Montserrat:wght@300;400;500;600&display=swap");
+
+/* ===== Page Background ===== */
+.roomsContainer {
+  padding: 80px 5%;
+  min-height: 100vh;
+  /* soft ivory gradient */
+  background: linear-gradient(to bottom, #faf9f6 0%, #f2f1ed 50%, #eceae5 100%);
+}
+
+/* ===== Main Title (Editorial Style) ===== */
+.roomsTitle {
+  /* 🔥 Updated to Cormorant Garamond */
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(34px, 5vw, 42px); /* Slightly larger for serif elegance */
+  font-weight: 600;
+  letter-spacing: 1px; /* Serif headings look better with tight spacing */
+  text-transform: capitalize; /* Editorial "Old Money" feel */
+  margin-bottom: 50px;
+  color: #1a1a1a;
+  text-align: center;
+}
+
+/* ===== Grid ===== */
+.roomsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 35px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+/* ===== Room Card ===== */
+.roomCard {
+  background: #ffffff;
+  border-radius: 12px; /* Slightly tighter for luxury feel */
+  overflow: hidden;
+  border: 1px solid #e6e4df;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+  transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  position: relative;
+}
+
+/* subtle top accent */
+.roomCard::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(to right, #1a1a1a, #d4af37); /* Hint of gold */
+  opacity: 0.3;
+}
+
+/* Hover */
+.roomCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+  border-color: #d6d6d6;
+}
+
+/* ===== Image ===== */
+.roomImage {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  filter: grayscale(10%) contrast(95%);
+  transition: 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.roomCard:hover .roomImage {
+  filter: grayscale(0%) contrast(100%);
+  transform: scale(1.08);
+}
+
+/* ===== Content ===== */
+.roomContent {
+  padding: 24px;
+}
+
+.roomTitle {
+  /* 🔥 Updated to Cormorant Garamond */
+  font-family: "Cormorant Garamond", serif;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+  color: #1a1a1a;
+}
+
+.roomDesc {
+  /* 🔥 Updated to Montserrat */
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+  line-height: 1.7;
+  color: #666666;
+  margin-bottom: 18px;
+  font-weight: 300;
+}
+
+.roomPrice {
+  /* 🔥 Updated to Montserrat */
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 24px;
+  display: block;
+}
+
+/* ===== Button Area ===== */
+.roomButtons {
+  display: flex;
+  gap: 12px;
+}
+
+/* Common Button Styles */
+.roomEditBtn,
+.roomDeleteBtn {
+  flex: 1;
+  padding: 12px;
+  font-family: "Montserrat", sans-serif; /* Buttons stay modern */
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  border-radius: 4px; /* Squared edges often feel more "expensive" */
+  transition: all 0.3s ease;
+}
+
+/* ===== Edit Button ===== */
+.roomEditBtn {
+  background: transparent;
+  color: #222;
+  border: 1px solid #d6d6d6;
+}
+
+.roomEditBtn:hover {
+  background: #1a1a1a;
+  color: #fff;
+  border-color: #1a1a1a;
+}
+
+/* ===== Delete Button ===== */
+.roomDeleteBtn {
+  background: transparent;
+  color: #b02a2a;
+  border: 1px solid rgba(176, 42, 42, 0.2);
+}
+
+.roomDeleteBtn:hover {
+  background: #b02a2a;
+  color: #ffffff;
+  border-color: #b02a2a;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+  .roomsContainer {
+    padding: 40px 20px;
+  }
+  .roomContent {
+    padding: 20px;
+  }
+}

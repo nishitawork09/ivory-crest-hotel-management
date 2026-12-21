@@ -1,0 +1,90 @@
+/* ===== Base Logout Button ===== */
+
+.logout-btn.default,
+.logout-btn.other {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  padding: 10px 24px;
+  background: rgba(255, 255, 255, 0.6); /* subtle glass feel */
+  backdrop-filter: blur(6px);
+  color: #222222;
+  border: 1px solid rgba(34, 34, 34, 0.15);
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  z-index: 100;
+}
+
+/* ===== Hover (Luxury Danger Feedback) ===== */
+.logout-btn.default:hover,
+.logout-btn.other:hover {
+  background: #2f1a1a; /* softer luxury maroon */
+  color: #ffffff;
+  border-color: #2f1a1a;
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(47, 26, 26, 0.15);
+}
+
+/* ===== Active ===== */
+.logout-btn.default:active,
+.logout-btn.other:active {
+  transform: scale(0.97);
+}
+
+/* ===== Focus (pro detail) ===== */
+.logout-btn.default:focus-visible,
+.logout-btn.other:focus-visible {
+  outline: 2px solid #999;
+  outline-offset: 4px;
+}
+/* ===== MOBILE FIX (Logout + Layout) ===== */
+@media (max-width: 768px) {
+  /* Make header cleaner */
+  .section-title h3 {
+    font-size: 24px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+  }
+
+  /* Fix logout position ONLY on mobile */
+  .logout-btn.default,
+  .logout-btn.other {
+    position: fixed; 
+    top: 15px;
+    right: 15px;
+    padding: 8px 16px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    z-index: 999;
+  }
+
+  /* Reduce spacing */
+  .rooms-container {
+    padding: 30px 15px;
+    gap: 25px;
+  }
+
+  /* Make cards smaller */
+  .room-card {
+    border-radius: 12px;
+  }
+
+  .room-img {
+    height: 200px;
+  }
+
+  .room-content {
+    padding: 20px;
+  }
+
+  /* Button adjust */
+  .book-btn {
+    padding: 12px;
+    font-size: 11px;
+  }
+}

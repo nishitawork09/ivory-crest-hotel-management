@@ -1,0 +1,43 @@
+/* ===== SEARCH BAR ===== */
+.searchBar {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+/* ===== INPUT + SELECT ===== */
+.searchBar input,
+.searchBar select {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 999px;
+  color: #1a1a1a;
+  padding: 12px 18px;
+  font-size: 13px;
+  outline: none;
+  transition: all 0.3s ease;
+  min-width: 180px;
+  font-family: "Montserrat", sans-serif; /* ✅ */
+  font-weight: 300;
+}
+
+/* ===== FOCUS ===== */
+.searchBar input:focus,
+.searchBar select:focus {
+  border-color: #222;
+  box-shadow: 0 0 0 3px rgba(34, 34, 34, 0.05);
+}
+
+/* ===== PLACEHOLDER ===== */
+.searchBar input::placeholder {
+  color: #999;
+  font-family: "Montserrat", sans-serif; /* ✅ */
+  font-weight: 300;
+}
+
+/* ===== HOVER ===== */
+.searchBar input:hover,
+.searchBar select:hover {
+  border-color: #cfcfcf;
+}
