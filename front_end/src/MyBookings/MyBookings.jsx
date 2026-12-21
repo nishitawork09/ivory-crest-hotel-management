@@ -5,7 +5,7 @@ import { jsPDF } from "jspdf";
 import { useNavigate } from "react-router-dom";
 import "./MyBookings.css";
 
-const API = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
+const API = import.meta.env.VITE_API_URL || "https://ivory-crest-backend.onrender.com/api";
 
 export default function MyBookings() {
   const nav = useNavigate();

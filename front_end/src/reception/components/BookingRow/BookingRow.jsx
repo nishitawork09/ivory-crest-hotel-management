@@ -4,7 +4,7 @@ import "./BookingRow.css";
 
 export default function BookingRow({ booking, refreshBookings }) {
   const token = localStorage.getItem("token");
-  const API = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
+  const API = import.meta.env.VITE_API_URL || "https://ivory-crest-backend.onrender.com/api";
 
   const checkIn = async () => {
     await axios.put(

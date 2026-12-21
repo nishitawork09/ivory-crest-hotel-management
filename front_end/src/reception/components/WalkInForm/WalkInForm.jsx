@@ -34,7 +34,7 @@ export default function WalkInForm({ refreshBookings }) {
         return;
       }
 
-      const res = await axios.get("http://localhost:5000/api/reception/rooms", {
+      const res = await axios.get("https://ivory-crest-backend.onrender.com/api/reception/rooms", {
         headers: {
           Authorization: `Bearer ${token}`,
         },
@@ -105,7 +105,7 @@ export default function WalkInForm({ refreshBookings }) {
     try {
       const token = localStorage.getItem("token");
 
-      await axios.post("http://localhost:5000/api/reception/walkin", formData, {
+      await axios.post("https://ivory-crest-backend.onrender.com/api/reception/walkin", formData, {
         headers: { Authorization: `Bearer ${token}` },
       });
 

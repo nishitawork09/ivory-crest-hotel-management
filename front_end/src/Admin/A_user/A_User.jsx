@@ -12,7 +12,7 @@ export default function A_Users() {
   }, []);
 
   const fetchUsers = async () => {
-    const res = await axios.get("http://localhost:5000/api/admin/users", {
+    const res = await axios.get("https://ivory-crest-backend.onrender.com/api/admin/users", {
       headers: { Authorization: `Bearer ${token}` },
     });
 
@@ -28,7 +28,7 @@ export default function A_Users() {
     );
     if (!confirmDelete) return;
 
-    await axios.delete(`http://localhost:5000/api/admin/users/${id}`, {
+    await axios.delete(`https://ivory-crest-backend.onrender.com/api/admin/users/${id}`, {
       headers: { Authorization: `Bearer ${token}` },
     });
 

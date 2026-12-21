@@ -71,7 +71,7 @@ export default function A_Analytics() {
   // Replace the URLs below with your actual API endpoints.
   // Expected response shapes are documented next to each call.
   useEffect(() => {
-    const BASE = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
+    const BASE = import.meta.env.VITE_API_URL || "https://ivory-crest-backend.onrender.com/api";
 
     async function fetchAll() {
       setLoading(true);

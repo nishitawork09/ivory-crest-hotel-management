@@ -16,7 +16,7 @@ export default function A_Rooms() {
 
   const fetchRooms = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/admin/rooms", {
+      const res = await axios.get("https://ivory-crest-backend.onrender.com/api/admin/rooms", {
         headers: { Authorization: `Bearer ${token}` },
       });
 
@@ -34,7 +34,7 @@ export default function A_Rooms() {
     if (!confirmDelete) return;
 
     try {
-      await axios.delete(`http://localhost:5000/api/admin/rooms/${id}`, {
+      await axios.delete(`https://ivory-crest-backend.onrender.com/api/admin/rooms/${id}`, {
         headers: { Authorization: `Bearer ${token}` },
       });
 
@@ -60,7 +60,7 @@ export default function A_Rooms() {
 
     try {
       await axios.put(
-        `http://localhost:5000/api/admin/rooms/${id}`,
+        `https://ivory-crest-backend.onrender.com/api/admin/rooms/${id}`,
         { price: newPrice },
         { headers: { Authorization: `Bearer ${token}` } },
       );

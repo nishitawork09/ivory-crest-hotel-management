@@ -4,7 +4,7 @@ import "./UserInfo.css";
 import LogoutButton from "../Logout-btn/Logout-btn";
 import { useNavigate } from "react-router-dom";
 
-const API = "http://localhost:5000/api";
+const API = "https://ivory-crest-backend.onrender.com/api";
 
 const UserInfo = () => {
   const navigate = useNavigate(); // ✅ moved inside the component

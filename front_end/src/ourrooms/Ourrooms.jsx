@@ -3,7 +3,7 @@ import "./Ourrooms.css";
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
 
-const API = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
+const API = import.meta.env.VITE_API_URL || "https://ivory-crest-backend.onrender.com/api";
 
 export default function Ourrooms({ showButton }) {
   const nav = useNavigate();

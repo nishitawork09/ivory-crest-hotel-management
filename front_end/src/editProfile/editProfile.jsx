@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import axios from "axios";
 import "./editProfile.css";
 
-const API = "http://localhost:5000/api";
+const API = "https://ivory-crest-backend.onrender.com/api";
 
 const EditProfile = () => {
   const navigate = useNavigate();

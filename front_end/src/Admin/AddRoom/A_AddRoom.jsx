@@ -29,7 +29,7 @@ export default function A_AddRoom({ setSection }) {
 
     try {
       await axios.post(
-        "http://localhost:5000/api/admin/rooms",
+        "https://ivory-crest-backend.onrender.com/api/admin/rooms",
         { roomNumber, title, price, capacity, img, desc }, // roomNumber added
         { headers: { Authorization: `Bearer ${token}` } },
       );

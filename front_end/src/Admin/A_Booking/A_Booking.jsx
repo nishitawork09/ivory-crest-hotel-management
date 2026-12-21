@@ -13,7 +13,7 @@ export default function A_Bookings() {
 
   const fetchBookings = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/admin/bookings", {
+      const res = await axios.get("https://ivory-crest-backend.onrender.com/api/admin/bookings", {
         headers: { Authorization: `Bearer ${token}` },
       });
 

@@ -11,7 +11,7 @@ export default function ReceptionDashboard() {
   const [search, setSearch] = useState("");
   const [statusFilter, setStatusFilter] = useState("");
   const [bookings, setBookings] = useState([]);
-  const API = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
+  const API = import.meta.env.VITE_API_URL || "https://ivory-crest-backend.onrender.com/api";
 
   const fetchBookings = async () => {
     try {

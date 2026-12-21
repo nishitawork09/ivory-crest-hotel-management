@@ -4,7 +4,7 @@ import axios from "axios";
 import "./AuthLuxury.css";
 import { useNavigate } from "react-router-dom";
 
-const API = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
+const API = import.meta.env.VITE_API_URL || "https://ivory-crest-backend.onrender.com/api";
 
 export default function Auth() {
   const nav = useNavigate();

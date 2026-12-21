@@ -86,7 +86,7 @@ export default function Payment() {
     if (!bookingId) return;
 
     await axios.put(
-      `http://localhost:5000/api/bookings/${bookingId}/confirm`,
+      `https://ivory-crest-backend.onrender.com/api/bookings/${bookingId}/confirm`,
       {
         checkin: bookingData.checkin,
         checkout: bookingData.checkout,
@@ -164,7 +164,7 @@ export default function Payment() {
         };
 
         const res = await axios.post(
-          "http://localhost:5000/api/bookings",
+          "https://ivory-crest-backend.onrender.com/api/bookings",
           finalData,
           { headers: { Authorization: `Bearer ${token}` } },
         );
@@ -203,7 +203,7 @@ export default function Payment() {
         };
 
         const res = await axios.post(
-          "http://localhost:5000/api/bookings",
+          "https://ivory-crest-backend.onrender.com/api/bookings",
           finalData,
           { headers: { Authorization: `Bearer ${token}` } },
         );
